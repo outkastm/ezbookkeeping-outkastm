@@ -1,0 +1,181 @@
+[en-us]
+name = "ezBookkeeping"
+auth = "MaysWind"
+descript = "Lightweight, self-hosted personal finance and bookkeeping app with desktop and mobile PWA interfaces, multi-currency support, analytics, and local SQLite storage."
+release_note = "Bundles ezBookkeeping v2.2.0 from official Docker Hub image"
+important = "1. Runs as Docker container ezbookkeeping-outkastm on port 3270 (UID/GID 1000:1000)<br/>2. Persistent data, storage, and ezbookkeeping.ini are saved under DockerAppData (/data, /storage, /conf)<br/>3. Register your account on first launch at http://NAS_IP:3270"
+
+[de-de]
+name = "ezBookkeeping"
+auth = "MaysWind"
+descript = "Leichtgewichtige, selbstgehostete App für persönliche Finanzen und Buchhaltung mit Desktop- und mobiler PWA-Oberfläche, Mehrwährungsunterstützung, Analysen und lokalem SQLite-Speicher."
+release_note = "Enthält ezBookkeeping v2.2.0 vom offiziellen Docker-Hub-Image"
+important = "1. Läuft als Docker-Container ezbookkeeping-outkastm auf Port 3270 (UID/GID 1000:1000)<br/>2. Dauerhafte Daten, Dateien und ezbookkeeping.ini werden unter DockerAppData (/data, /storage, /conf) gespeichert<br/>3. Registrieren Sie Ihr Konto beim ersten Start unter http://NAS_IP:3270"
+
+[es-es]
+name = "ezBookkeeping"
+auth = "MaysWind"
+descript = "Aplicación ligera y autoalojada de finanzas personales y contabilidad con interfaz de escritorio y PWA móvil, soporte multidivisa, análisis y almacenamiento SQLite local."
+release_note = "Incluye ezBookkeeping v2.2.0 desde la imagen oficial de Docker Hub"
+important = "1. Se ejecuta como contenedor Docker ezbookkeeping-outkastm en el puerto 3270 (UID/GID 1000:1000)<br/>2. Los datos, archivos y ezbookkeeping.ini se guardan en DockerAppData (/data, /storage, /conf)<br/>3. Registre su cuenta en el primer inicio en http://NAS_IP:3270"
+
+[fr-fr]
+name = "ezBookkeeping"
+auth = "MaysWind"
+descript = "Application légère et auto-hébergée de finances personnelles et de comptabilité avec interfaces bureau et PWA mobile, support multidevise, analyses et stockage SQLite local."
+release_note = "Intègre ezBookkeeping v2.2.0 depuis l'image officielle Docker Hub"
+important = "1. S'exécute dans le conteneur Docker ezbookkeeping-outkastm sur le port 3270 (UID/GID 1000:1000)<br/>2. Les données, fichiers et ezbookkeeping.ini sont stockés dans DockerAppData (/data, /storage, /conf)<br/>3. Créez votre compte lors du premier lancement sur http://NAS_IP:3270"
+
+[hu-hu]
+name = "ezBookkeeping"
+auth = "MaysWind"
+descript = "Könnyűsúlyú, önállóan üzemeltetett személyes pénzügyi és könyvelési alkalmazás asztali és mobil PWA felülettel, többvalutás támogatással, elemzésekkel és helyi SQLite tárolással."
+release_note = "A hivatalos Docker Hub képfájlból származó ezBookkeeping v2.2.0 verziót tartalmazza"
+important = "1. Az ezbookkeeping-outkastm Docker-konténerként fut a 3270-es porton (UID/GID 1000:1000)<br/>2. Az adatok, mellékletek és az ezbookkeeping.ini a DockerAppData mappában (/data, /storage, /conf) tárolódnak<br/>3. Első indításkor regisztrálja fiókját a http://NAS_IP:3270 címen"
+
+[it-it]
+name = "ezBookkeeping"
+auth = "MaysWind"
+descript = "Applicazione leggera e self-hosted per finanze personali e contabilità con interfacce desktop e PWA mobile, supporto multivaluta, analisi e archiviazione locale SQLite."
+release_note = "Include ezBookkeeping v2.2.0 dall'immagine ufficiale Docker Hub"
+important = "1. Viene eseguito come container Docker ezbookkeeping-outkastm sulla porta 3270 (UID/GID 1000:1000)<br/>2. Dati, allegati ed ezbookkeeping.ini sono salvati in DockerAppData (/data, /storage, /conf)<br/>3. Registra il tuo account al primo avvio su http://NAS_IP:3270"
+
+[ja-jp]
+name = "ezBookkeeping"
+auth = "MaysWind"
+descript = "デスクトップおよびモバイルPWA対応、多通貨サポート、分析グラフ、ローカルSQLiteストレージを備えた軽量なセルフホスト型家計簿・個人財務アプリです。"
+release_note = "公式Docker HubイメージのezBookkeeping v2.2.0を同梱"
+important = "1. Dockerコンテナ ezbookkeeping-outkastm としてポート3270（UID/GID 1000:1000）で動作します<br/>2. 永続データ、添付ファイル、ezbookkeeping.ini は DockerAppData（/data、/storage、/conf）に保存されます<br/>3. 初回起動時に http://NAS_IP:3270 でアカウントを登録してください"
+
+[ko-kr]
+name = "ezBookkeeping"
+auth = "MaysWind"
+descript = "데스크톱 및 모바일 PWA 인터페이스, 다중 통화 지원, 통계 분석 및 로컬 SQLite 저장소를 갖춘 경량 셀프 호스팅 개인 가계부 앱입니다."
+release_note = "공식 Docker Hub 이미지의 ezBookkeeping v2.2.0 포함"
+important = "1. 포트 3270(UID/GID 1000:1000)에서 ezbookkeeping-outkastm Docker 컨테이너로 실행됩니다<br/>2. 데이터, 첨부 파일 및 ezbookkeeping.ini는 DockerAppData(/data, /storage, /conf)에 저장됩니다<br/>3. 첫 실행 시 http://NAS_IP:3270 에서 계정을 등록하세요"
+
+[pl-pl]
+name = "ezBookkeeping"
+auth = "MaysWind"
+descript = "Lekka, samodzielnie hostowana aplikacja do finansów osobistych i księgowości z interfejsem desktopowym i mobilnym PWA, obsługą wielu walut, analizami i lokalną bazą SQLite."
+release_note = "Zawiera ezBookkeeping v2.2.0 z oficjalnego obrazu Docker Hub"
+important = "1. Działa jako kontener Docker ezbookkeeping-outkastm na porcie 3270 (UID/GID 1000:1000)<br/>2. Dane, załączniki i plik ezbookkeeping.ini są zapisywane w DockerAppData (/data, /storage, /conf)<br/>3. Przy pierwszym uruchomieniu zarejestruj swoje konto pod adresem http://NAS_IP:3270"
+
+[pt-pt]
+name = "ezBookkeeping"
+auth = "MaysWind"
+descript = "Aplicação leve e auto-hospedada de finanças pessoais e contabilidade com interfaces desktop e PWA móvel, suporte multimoeda, análises e armazenamento local SQLite."
+release_note = "Inclui ezBookkeeping v2.2.0 a partir da imagem oficial do Docker Hub"
+important = "1. Executa como contentor Docker ezbookkeeping-outkastm na porta 3270 (UID/GID 1000:1000)<br/>2. Os dados, anexos e o ezbookkeeping.ini são guardados em DockerAppData (/data, /storage, /conf)<br/>3. Registe a sua conta no primeiro arranque em http://NAS_IP:3270"
+
+[ru-ru]
+name = "ezBookkeeping"
+auth = "MaysWind"
+descript = "Лёгкое самостоятельно размещаемое приложение для учёта личных финансов с интерфейсами для ПК и мобильной PWA, поддержкой нескольких валют, аналитикой и локальной базой SQLite."
+release_note = "Включает ezBookkeeping v2.2.0 из официального образа Docker Hub"
+important = "1. Работает как Docker-контейнер ezbookkeeping-outkastm на порту 3270 (UID/GID 1000:1000)<br/>2. Данные, вложения и ezbookkeeping.ini сохраняются в DockerAppData (/data, /storage, /conf)<br/>3. При первом запуске зарегистрируйте учётную запись по адресу http://NAS_IP:3270"
+
+[tr-tr]
+name = "ezBookkeeping"
+auth = "MaysWind"
+descript = "Masaüstü ve mobil PWA arayüzleri, çoklu para birimi desteği, analizler ve yerel SQLite depolaması sunan hafif, kendi sunucunuzda barındırılan kişisel finans ve muhasebe uygulaması."
+release_note = "Resmi Docker Hub imajından ezBookkeeping v2.2.0 sürümünü içerir"
+important = "1. 3270 numaralı bağlantı noktasında ezbookkeeping-outkastm Docker kapsayıcısı olarak çalışır (UID/GID 1000:1000)<br/>2. Veriler, dosyalar ve ezbookkeeping.ini DockerAppData (/data, /storage, /conf) altında saklanır<br/>3. İlk açılışta http://NAS_IP:3270 adresinden hesabınızı kaydedin"
+
+[zh-cn]
+name = "ezBookkeeping"
+auth = "MaysWind"
+descript = "轻量级自托管个人记账与财务管理应用，支持桌面端与移动端 PWA 界面、多币种、图表分析及本地 SQLite 存储。"
+release_note = "打包自官方 Docker Hub 镜像 ezBookkeeping v2.2.0"
+important = "1. 作为 Docker 容器 ezbookkeeping-outkastm 运行在 3270 端口（UID/GID 1000:1000）<br/>2. 持久化数据、附件与 ezbookkeeping.ini 保存在 DockerAppData（/data、/storage、/conf）目录中<br/>3. 首次启动请访问 http://NAS_IP:3270 注册您的账户"
+
+[zh-hk]
+name = "ezBookkeeping"
+auth = "MaysWind"
+descript = "輕量級自託管個人記帳與財務管理應用程式，支援桌面端與流動端 PWA 介面、多幣種、圖表分析及本地 SQLite 儲存。"
+release_note = "封裝自官方 Docker Hub 映像 ezBookkeeping v2.2.0"
+important = "1. 作為 Docker 容器 ezbookkeeping-outkastm 運行於 3270 埠（UID/GID 1000:1000）<br/>2. 持久化資料、附件與 ezbookkeeping.ini 儲存在 DockerAppData（/data、/storage、/conf）資料夾中<br/>3. 首次啟動請前往 http://NAS_IP:3270 註冊您的帳戶"
+
+[cs-cz]
+name = "ezBookkeeping"
+auth = "MaysWind"
+descript = "Lehká, samoobslužně hostovaná aplikace pro osobní finance a účetnictví s rozhraním pro počítač i mobilní PWA, podporou více měn, analytikou a lokálním úložištěm SQLite."
+release_note = "Obsahuje ezBookkeeping v2.2.0 z oficiálního obrazu Docker Hub"
+important = "1. Běží jako Docker kontejner ezbookkeeping-outkastm na portu 3270 (UID/GID 1000:1000)<br/>2. Data, přílohy a ezbookkeeping.ini jsou uloženy v DockerAppData (/data, /storage, /conf)<br/>3. Při prvním spuštění si zaregistrujte účet na adrese http://NAS_IP:3270"
+
+[da-dk]
+name = "ezBookkeeping"
+auth = "MaysWind"
+descript = "Letvægts, selvhostet app til privatøkonomi og bogføring med desktop- og mobil-PWA-brugerflade, flervalutaunderstøttelse, analyser og lokal SQLite-lagring."
+release_note = "Indeholder ezBookkeeping v2.2.0 fra det officielle Docker Hub-image"
+important = "1. Kører som Docker-containeren ezbookkeeping-outkastm på port 3270 (UID/GID 1000:1000)<br/>2. Data, vedhæftninger og ezbookkeeping.ini gemmes under DockerAppData (/data, /storage, /conf)<br/>3. Opret din konto ved første opstart på http://NAS_IP:3270"
+
+[nl-nl]
+name = "ezBookkeeping"
+auth = "MaysWind"
+descript = "Lichtgewicht, zelfgehoste app voor persoonlijke financiën en boekhouding met desktop- en mobiele PWA-interface, ondersteuning voor meerdere valuta's, analyses en lokale SQLite-opslag."
+release_note = "Bevat ezBookkeeping v2.2.0 van de officiële Docker Hub-image"
+important = "1. Draait als Docker-container ezbookkeeping-outkastm op poort 3270 (UID/GID 1000:1000)<br/>2. Gegevens, bijlagen en ezbookkeeping.ini worden opgeslagen onder DockerAppData (/data, /storage, /conf)<br/>3. Registreer uw account bij de eerste keer starten op http://NAS_IP:3270"
+
+[nb-no]
+name = "ezBookkeeping"
+auth = "MaysWind"
+descript = "Lettvekts, selvhostet app for privatøkonomi og regnskap med skrivebords- og mobil-PWA-grensesnitt, støtte for flere valutaer, analyser og lokal SQLite-lagring."
+release_note = "Inkluderer ezBookkeeping v2.2.0 fra offisielt Docker Hub-image"
+important = "1. Kjører som Docker-beholderen ezbookkeeping-outkastm på port 3270 (UID/GID 1000:1000)<br/>2. Data, vedlegg og ezbookkeeping.ini lagres under DockerAppData (/data, /storage, /conf)<br/>3. Registrer kontoen din ved første oppstart på http://NAS_IP:3270"
+
+[sv-se]
+name = "ezBookkeeping"
+auth = "MaysWind"
+descript = "Lättviktig, självhostad app för privatekonomi och bokföring med skrivbords- och mobil-PWA-gränssnitt, stöd för flera valutor, analyser och lokal SQLite-lagring."
+release_note = "Innehåller ezBookkeeping v2.2.0 från den officiella Docker Hub-avbildningen"
+important = "1. Körs som Docker-containern ezbookkeeping-outkastm på port 3270 (UID/GID 1000:1000)<br/>2. Data, bilagor och ezbookkeeping.ini sparas under DockerAppData (/data, /storage, /conf)<br/>3. Registrera ditt konto vid första starten på http://NAS_IP:3270"
+
+[el-gr]
+name = "ezBookkeeping"
+auth = "MaysWind"
+descript = "Ελαφριά, αυτοφιλοξενούμενη εφαρμογή προσωπικών οικονομικών και λογιστικής με διεπαφές υπολογιστή και κινητού PWA, υποστήριξη πολλαπλών νομισμάτων, αναλύσεις και τοπική αποθήκευση SQLite."
+release_note = "Περιλαμβάνει το ezBookkeeping v2.2.0 από την επίσημη εικόνα του Docker Hub"
+important = "1. Εκτελείται ως κοντέινερ Docker ezbookkeeping-outkastm στη θύρα 3270 (UID/GID 1000:1000)<br/>2. Δεδομένα, συνημμένα και το ezbookkeeping.ini αποθηκεύονται στο DockerAppData (/data, /storage, /conf)<br/>3. Δημιουργήστε τον λογαριασμό σας στην πρώτη εκκίνηση στη διεύθυνση http://NAS_IP:3270"
+
+[ro-ro]
+name = "ezBookkeeping"
+auth = "MaysWind"
+descript = "Aplicație ușoară și auto-găzduită pentru finanțe personale și contabilitate, cu interfețe desktop și PWA mobil, suport multivalută, analize și stocare locală SQLite."
+release_note = "Include ezBookkeeping v2.2.0 din imaginea oficială Docker Hub"
+important = "1. Rulează ca container Docker ezbookkeeping-outkastm pe portul 3270 (UID/GID 1000:1000)<br/>2. Datele, atașamentele și ezbookkeeping.ini sunt salvate în DockerAppData (/data, /storage, /conf)<br/>3. Înregistrați-vă contul la prima pornire la adresa http://NAS_IP:3270"
+
+[th-th]
+name = "ezBookkeeping"
+auth = "MaysWind"
+descript = "แอปการเงินส่วนบุคคลและทำบัญชีแบบโฮสต์เองน้ำหนักเบา พร้อมอินเทอร์เฟซเดสก์ท็อปและมือถือแบบ PWA รองรับหลายสกุลเงิน การวิเคราะห์ และฐานข้อมูล SQLite ในเครื่อง"
+release_note = "รวม ezBookkeeping v2.2.0 จากอิมเมจ Docker Hub อย่างเป็นทางการ"
+important = "1. ทำงานเป็นคอนเทนเนอร์ Docker ezbookkeeping-outkastm บนพอร์ต 3270 (UID/GID 1000:1000)<br/>2. ข้อมูล ไฟล์แนบ และ ezbookkeeping.ini ถูกบันทึกไว้ภายใต้ DockerAppData (/data, /storage, /conf)<br/>3. ลงทะเบียนบัญชีของคุณเมื่อเปิดใช้งานครั้งแรกที่ http://NAS_IP:3270"
+
+[vi-vn]
+name = "ezBookkeeping"
+auth = "MaysWind"
+descript = "Ứng dụng tài chính cá nhân và ghi chép sổ sách nhẹ, tự lưu trữ với giao diện máy tính và PWA di động, hỗ trợ đa tiền tệ, phân tích biểu đồ và lưu trữ SQLite cục bộ."
+release_note = "Đóng gói ezBookkeeping v2.2.0 từ image Docker Hub chính thức"
+important = "1. Chạy dưới dạng container Docker ezbookkeeping-outkastm trên cổng 3270 (UID/GID 1000:1000)<br/>2. Dữ liệu, tệp đính kèm và ezbookkeeping.ini được lưu trong DockerAppData (/data, /storage, /conf)<br/>3. Đăng ký tài khoản trong lần khởi chạy đầu tiên tại http://NAS_IP:3270"
+
+[id-id]
+name = "ezBookkeeping"
+auth = "MaysWind"
+descript = "Aplikasi keuangan pribadi dan pembukuan ringan yang di-host sendiri dengan antarmuka desktop dan PWA seluler, dukungan multimata uang, analitik, serta penyimpanan SQLite lokal."
+release_note = "Menyertakan ezBookkeeping v2.2.0 dari image resmi Docker Hub"
+important = "1. Berjalan sebagai kontainer Docker ezbookkeeping-outkastm pada port 3270 (UID/GID 1000:1000)<br/>2. Data, lampiran, dan ezbookkeeping.ini disimpan di bawah DockerAppData (/data, /storage, /conf)<br/>3. Daftarkan akun Anda saat pertama kali dijalankan di http://NAS_IP:3270"
+
+[ar-sa]
+name = "ezBookkeeping"
+auth = "MaysWind"
+descript = "تطبيق خفيف ومستضاف ذاتياً لإدارة الشؤون المالية الشخصية والمحاسبة بواجهات لسطح المكتب وتطبيق PWA للجوال، مع دعم العملات المتعددة والتحليلات وتخزين SQLite محلي."
+release_note = "يتضمن ezBookkeeping v2.2.0 من صورة Docker Hub الرسمية"
+important = "1. يعمل كحاوية Docker باسم ezbookkeeping-outkastm على المنفذ 3270 (UID/GID 1000:1000)<br/>2. يتم حفظ البيانات والمرفقات وملف ezbookkeeping.ini ضمن DockerAppData (/data و /storage و /conf)<br/>3. سجّل حسابك عند التشغيل الأول عبر http://NAS_IP:3270"
+
+[he-il]
+name = "ezBookkeeping"
+auth = "MaysWind"
+descript = "אפליקציית ניהול כספים אישיים והנהלת חשבונות קלת משקל באירוח עצמי עם ממשקי מחשב ומובייל PWA, תמיכה במספר מטבעות, אנליטיקה ואחסון SQLite מקומי."
+release_note = "כולל את ezBookkeeping v2.2.0 מתמונת ה-Docker Hub הרשמית"
+important = "1. פועל כמכולת Docker בשם ezbookkeeping-outkastm בפורט 3270 (UID/GID 1000:1000)<br/>2. נתונים, קבצים מצורפים והקובץ ezbookkeeping.ini נשמרים תחת DockerAppData (/data, /storage, /conf)<br/>3. הירשם וצור את חשבונך בהפעלה הראשונה בכתובת http://NAS_IP:3270"
